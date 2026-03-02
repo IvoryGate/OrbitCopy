@@ -1,0 +1,34 @@
+# 编译产物
+
+build/
+bin/
+obj/
+*.a
+*.lib
+*.so
+*.dylib
+*.exe
+*.out
+
+# 缓存与配置
+
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.patch
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# 第三方源码
+
+external/
+
+# 备份与临时文件
+
+*.bak
+*.tmp
+*.log
